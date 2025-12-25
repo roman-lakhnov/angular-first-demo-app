@@ -1,4 +1,9 @@
 # Angular Homes App
+
+This is an Angular training project
+
+## How to run
+
 - Install Angular if you don't have it installed
 
   `npm install -g @angular/cli`
@@ -13,8 +18,8 @@
 
 - Install the depencies
 
-  `npm install` 
+  `npm install`
 
-- Run the application 
+- Run the application
 
   `ng serve`
